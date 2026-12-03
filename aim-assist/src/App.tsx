@@ -18,9 +18,16 @@ export default function App() {
     <div style={{ minHeight: "100vh", background: BG, fontFamily: "system-ui,sans-serif", color: "#fff" }}>
       {/* Header */}
       <div style={{ background: "#13132A", borderBottom: `1px solid ${BORDER}`, padding: "18px 20px 14px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <div>
-          <div style={{ fontSize: 24, fontWeight: 900, color: GOLD, letterSpacing: 1 }}>AIMxASSIST</div>
-          <div style={{ fontSize: 11, color: "#8888BB", marginTop: 2 }}>Carrom Aim Line Tool • v9.0</div>
+        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+          <img
+            src="/logo.png"
+            alt="AIMxASSIST logo"
+            style={{ width: 40, height: 40, borderRadius: 20, objectFit: "cover", border: `1.5px solid ${GOLD}` }}
+          />
+          <div>
+            <div style={{ fontSize: 24, fontWeight: 900, color: GOLD, letterSpacing: 1 }}>AIMxASSIST</div>
+            <div style={{ fontSize: 11, color: "#8888BB", marginTop: 2 }}>Carrom Aim Line Tool • v9.0</div>
+          </div>
         </div>
         <div style={{
           background: overlayOpen ? "#0A2A10" : "#1A1A0A",

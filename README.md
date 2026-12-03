@@ -21,7 +21,7 @@ This is **source code only** — you must build the APK yourself in Android Stud
 
 ### Easiest: let GitHub build the APK for you
 See **`GITHUB_BUILD_GUIDE.md`** — no PC tools needed, just a free GitHub account.
-The repo includes a `.github/workflows/build-apk.yml` that compiles the debug APK
+The repo includes a `.github/workflows/build-debug-apk.yml` that compiles the debug APK
 automatically and lets you download it from the Actions tab.
 
 ### Or build locally on your PC

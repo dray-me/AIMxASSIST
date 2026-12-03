@@ -47,9 +47,9 @@ This guide is for someone who has never used GitHub before. It takes about 10 mi
 | Problem | Fix |
 |---|---|
 | Build fails with "Could not resolve com.quickbirdstudios:opencv" | JitPack was temporarily down. Re-run the workflow (Actions → click run → "Re-run all jobs") |
-| Build fails with "SDK location not found" | Shouldn't happen — but if it does, the workflow file (`.github/workflows/build-apk.yml`) was not uploaded. Check it's in your repo. |
+| Build fails with "SDK location not found" | Shouldn't happen — but if it does, the workflow file (`.github/workflows/build-debug-apk.yml`) was not uploaded. Check it's in your repo. |
 | Build fails with `command not found: npm` | The `.github` folder didn't upload. Re-upload, ensuring hidden folders are visible. |
-| "I don't see the Actions tab running anything" | The `.github/workflows/build-apk.yml` file is missing or in the wrong place. It must be at exactly `.github/workflows/build-apk.yml` — not `github/workflows/` or anywhere else. |
+| "I don't see the Actions tab running anything" | The `.github/workflows/build-debug-apk.yml` file is missing or in the wrong place. It must be at exactly `.github/workflows/build-debug-apk.yml` — not `github/workflows/` or anywhere else. |
 | "App installed but won't open" | Check that you installed `app-debug.apk` — not the source zip. On Android 8+, allow your file manager to install unknown apps in Settings → Apps → [your file manager] → Install unknown apps. |
 
 ## Re-building after changes

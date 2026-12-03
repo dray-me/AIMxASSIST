@@ -12,7 +12,7 @@
 
 ## What you need installed on your PC
 1. **Node.js** (v18 LTS) → https://nodejs.org
-2. **JDK 11** → https://adoptium.net
+2. **JDK 17** → https://adoptium.net
 3. **Android Studio** (Hedgehog or newer) → https://developer.android.com/studio
 4. In Android Studio → SDK Manager → install **Android SDK API 34** and **NDK r23+**.
 
@@ -68,7 +68,7 @@ npx react-native run-android
 | `Could not find :opencv:4.5.3.0` | JitPack is unreachable. Re-run sync, check internet. |
 | `Duplicate libopencv_java4.so` | Already handled by `pickFirst` in `app/build.gradle`. |
 | `compileSdkVersion 34 not found` | SDK Manager → install Android 14 (API 34) platform. |
-| `JAVA_HOME not set` | Set env var to your JDK 11 install. |
+| `JAVA_HOME not set` | Set env var to your JDK 17 install. |
 | `NDK not configured` | SDK Manager → SDK Tools tab → install NDK (Side by side). |
 | `failed to find Build Tools 34.0.0` | SDK Manager → install Build Tools 34.0.0. |
 | App installs but immediately closes | Check `adb logcat | grep BitAim` — usually OpenCV init failure on x86 emulator. Use a real arm64 device. |

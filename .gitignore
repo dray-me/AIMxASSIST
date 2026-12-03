@@ -10,3 +10,5 @@ android/app/build/
 android/build/
 *.apk
 *.aab
+local.properties
+!artifacts/apk/*.apk
